@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Política de Privacidad - Mi Asistente Alexa</title>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 800px; margin: 40px auto; padding: 20px; line-height: 1.6; }
+        h1 { color: #6A5ACD; }
+        h2 { color: #5A4ACD; margin-top: 1.5em; }
+        small { color: #666; }
+    </style>
+</head>
+<body>
+    <h1>Política de Privacidad</h1>
+    <p><strong>Mi Asistente Alexa</strong> respeta tu privacidad y está comprometido con la transparencia.</p>
+
+    <h2>¿Qué datos recopilamos?</h2>
+    <p><strong>Ninguno.</strong> Esta app y skill <strong>no recopilan, almacenan ni comparten información personal</strong> de los usuarios.</p>
+
+    <h2>¿Dónde se guardan las notas?</h2>
+    <p>Las notas se guardan <strong>localmente en tu dispositivo</strong>. Si usas sincronización con Firebase, los datos se almacenan únicamente para que aparezcan en tu app y <strong>no se comparten con terceros</strong>.</p>
+
+    <h2>¿Usamos cookies o rastreo?</h2>
+    <p>No. No usamos cookies, ni analytics, ni publicidad.</p>
+
+    <h2>Contacto</h2>
+    <p>Para consultas sobre privacidad: <a href="mailto:tuemail@example.com">tuemail@example.com</a></p>
+
+    <p><small>Última actualización: 12 de noviembre de 2025</small></p>
+</body>
+</html>
